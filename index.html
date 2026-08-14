@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Das Manikpuri - Happy Independence Day 🇮🇳</title>
+    <!-- Canvas Confetti Library for Fireworks Animation -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            background: linear-gradient(#FF9933, #FFFFFF, #128807);
+            min-height: 100vh;
+            margin: 0;
+            padding: 15px;
+            overflow-x: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Card Container */
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px 20px;
+            border-radius: 20px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 3px solid #000080;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Flag Wave Animation */
+        @keyframes flagWave {
+            0% { transform: rotate(-4deg); }
+            50% { transform: rotate(4deg); }
+            100% { transform: rotate(-4deg); }
+        }
+
+        .flag-img {
+            width: 110px;
+            animation: flagWave 2.5s infinite ease-in-out;
+            filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.2));
+        }
+
+        /* Text Glow Animations */
+        @keyframes textGlow {
+            0% { text-shadow: 0 0 5px #FF9933; }
+            50% { text-shadow: 0 0 20px #128807; }
+            100% { text-shadow: 0 0 5px #FF9933; }
+        }
+
+        h1 {
+            color: #FF9933;
+            font-size: 26px;
+            margin: 15px 0 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: #000080;
+            font-size: 20px;
+            margin-top: 0;
+        }
+
+        .sender-name {
+            font-size: 21px;
+            font-weight: bold;
+            color: #FF9933;
+            background: linear-gradient(to right, #FF9933, #000080, #128807);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 15px 0;
+            animation: textGlow 2s infinite;
+        }
+
+        .message-text {
+            font-size: 18px;
+            color: #333;
+            line-height: 1.5;
+            font-weight: 600;
+        }
+
+        /* Buttons */
+        .btn-play {
+            padding: 14px 28px;
+            background: linear-gradient(to right, #252321, #128807);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin-top: 8px;
+            transition: transform 0.2s;
+        }
+
+        .btn-play:active {
+            transform: scale(0.95);
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 22px;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        /* Music Floating Icon */
+        .music-btn {
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            background: #000080;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+        }
+    .message-text-2{
+         padding: 5px 5px;
+            background: linear-gradient(to right, #e60aa8, #e40ed5);
+            color: rgb(248, 244, 244);
+            border: none;
+            border-radius: 10px;
+            font-size: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 20px 50px rgba(3, 0, 0, 0.2);
+            margin-top: 2px;
+            transition: transform 0.2s;
+            display: inline-block;
+            font-style: italic;
+    }
+    </style>
+</head>
+<body>
+
+<button class="music-btn" onclick="toggleMusic()" id="mBtn">🎵</button>
+
+<!-- Background Audio (Replace with any Deshbhakti MP3 Link if needed) -->
+<audio id="bgMusic" loop preload="auto">
+    <source src="C:\Users\user\Downloads\15_august.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_India.svg" alt="Indian Flag" class="flag-img">
+    
+    <h1>🇮🇳 15 August 🇮🇳</h1>
+    <h2>Happy Independence Day</h2> 
+
+    <div class="sender-name">✨ Sandeep Das Manikpuri ✨</div>
+
+    <p class="message-text">
+        aapko aur aapke parivar ko swatantrata diwas ki hardik shubhkamnaye! 🎆🇮🇳
+    </p>
+    <div class="msg">
+<p class="message-text-2">
+        ✨website,Android apps,ios apps ke liye contect kare<br> all type apps webite bante hai✨
+    </p>
+</div>
+    <button class="btn-play" onclick="startCelebration()">🎉 Music + Animation Start Karein 🎉</button>
+
+    <br>
+    
+</div>
+
+<script>
+    var music = document.getElementById("bgMusic");
+
+    function startCelebration() {
+        // Play Audio
+        music.play();
+        document.getElementById("mBtn").innerText = "🔊";
+
+        // Launch Confetti / Fireworks Animation (Tiranga Colors)
+        var count = 200;
+        var defaults = { origin: { y: 0.7 } };
+
+        function fire(particleRatio, opts) {
+            confetti(Object.assign({}, defaults, opts, {
+                particleCount: Math.floor(count * particleRatio)
+            }));
+        }
+
+        fire(0.25, { spread: 26, startVelocity: 55, colors: ['#FF9933', '#FFFFFF', '#128807'] });
+        fire(0.2, { spread: 60, colors: ['#FF9933', '#000080', '#128807'] });
+        fire(0.35, { spread: 100, decay: 0.91, scalar: 0.8, colors: ['#FF9933', '#FFFFFF', '#128807'] });
+        fire(0.1, { spread: 120, startVelocity: 25, decay: 0.92, scalar: 1.2, colors: ['#FF9933', '#128807'] });
+        fire(0.1, { spread: 120, startVelocity: 45, colors: ['#000080', '#FFFFFF'] });
+    }
+
+    function toggleMusic() {
+        if (music.paused) {
+            music.play();
+            document.getElementById("mBtn").innerText = "🔊";
+        } else {
+            music.pause();
+            document.getElementById("mBtn").innerText = "🔇";
+        }
+    }
+
+    // Set WhatsApp Share Link automatically
+    var currentUrl = window.location.href;
+    var shareMsg = "🇮🇳 *Sandeep Das Manikpuri* ki taraf se aapko Swatantrata Diwas ki Hardik Shubhkamnaye! 🎆%0A%0AAnimation aur Music sunne ke liye link par click karein 👇%0A" + encodeURIComponent(currentUrl);
+    document.getElementById("whatsappLink").href = "https://api.whatsapp.com/send?text=" + shareMsg;
+</script>
+
+</body>
+</html>
